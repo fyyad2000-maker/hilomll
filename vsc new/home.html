@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <title>yaana the queen</title>
+  <style>
+    body {
+      margin: 0;
+      height: 160vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: Arial, sans-serif;
+    }
+
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      text-align: center;
+      width: 350px;
+    }
+
+    .big-timer {
+  font-size: 28px;
+  font-weight: 400;
+  margin-bottom: 15px;
+  font-style: normal;
+  letter-spacing: 2px;
+  text-shadow: 0 0 8px rgba(255,182,193,0.8),
+               0 0 15px rgba(255,182,193,0.6);
+}
+
+    .text-time {
+      font-family: font-family: font-family: "Indie Flower", cursive;;
+      font-size: 18px;
+      color: #555;
+    }
+    
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <div class="big-timer" id="timer">00 00 00 00</div>
+  <div class="text-time" id="readable"></div>
+</div>
+
+<script>
+const startDate = new Date(2025, 11, 24);
+
+function updateTimer() {
+  const now = new Date();
+  let diff = Math.max(0, now - startDate);
+
+  const totalSeconds = Math.floor(diff / 1000);
+
+  const years = Math.floor(totalSeconds / (365 * 24 * 60 * 60));
+  const months = Math.floor((totalSeconds % (365 * 24 * 60 * 60)) / (30 * 24 * 60 * 60));
+  const days = Math.floor((totalSeconds % (30 * 24 * 60 * 60)) / (24 * 60 * 60));
+  const minutes = Math.floor((totalSeconds % (60 * 60)) / 60);
+  const seconds = totalSeconds % 60;
+
+  document.getElementById("timer").innerText =
+    String(years).padStart(2,'0') + "y " +
+    String(months).padStart(2,'0') + "m " +
+    String(days).padStart(2,'0') + "d  " +
+    String(minutes).padStart(2,'0') + "ms " +
+   String(seconds).padStart(2,'0') + "s";
+
+  document.getElementById("readable").innerText =
+    `${years} year(s) ${months} month(s) ${days} day(s) ${minutes} minute(s) ${seconds} second(s) together w yaana:333`;
+}
+
+setInterval(updateTimer, 1000);
+updateTimer();
+</script>
+
+<div class="image-stack-top">
+
+  <div class="top-img">
+    <img src="https://instagram.fdac196-1.fna.fbcdn.net/v/t1.15752-9/630317920_788329010953746_6532151012527889316_n.webp?stp=dst-png&_nc_cat=103&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=pAebXASYy2EQ7kNvwFgh_N-&_nc_oc=AdlS-FzL3xNdzRA3-UkT269GxmwcEK8_izBEkypmnpDdWEg7XQ3gpUtuzorsoUWwafE&_nc_zt=23&_nc_ht=instagram.fdac196-1.fna&_nc_ss=8&oh=03_Q7cD4wE-nKvIJLepDAXM0i1j5UfFYlFWq11I2joSaUIBQV8myg&oe=69CE72FA">
+  </div>
+
+  <div class="top-img">
+    <img src="https://instagram.fdac196-1.fna.fbcdn.net/v/t1.15752-9/637191557_1994969767760949_4577216960801390679_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=zhkRH-ihM78Q7kNvwEycDzk&_nc_oc=AdkDygyHTRpqIF4VwgkGoq7DTkJnBOEzeGpqxVWI1mi0uBHHPfl0dlH6iY0B5vZZpj4&_nc_zt=23&_nc_ht=instagram.fdac196-1.fna&_nc_ss=8&oh=03_Q7cD4wHNfVTUYremk_pl6hSzATSsvSMJy9fmmb_AbAuzVhuoBA&oe=69CE7DC4">
+  </div>
+
+  <div class="top-img">
+    <img src="https://instagram.fdac134-1.fna.fbcdn.net/v/t1.15752-9/619108856_898018426195906_5732471369965635631_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=a1bQxxZvtdEQ7kNvwGMjUq2&_nc_oc=Admgo_FjfEsOX2CaQBqlH2BEV6jdQ_V8elY6OzDjhscQolzX7L032a3qgWm262SRPK8&_nc_zt=23&_nc_ht=instagram.fdac134-1.fna&_nc_ss=8&oh=03_Q7cD4wHN5w7aNi7SWxBSHHEZrKfukfyGJA9UoJ7COHya7LkNpw&oe=69CE8918">
+  </div>
+
+</div>
+<style>
+.image-stack-top {
+  position: absolute;
+  top: 40px;
+  width: 100-%;
+  display: flex; 
+  align-items: center;
+  gap: 120px;
+}
+
+/* Image card */
+.top-img {
+  width: 340px;
+  height: 400px;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow:
+    0 0 25px rgba(255,182,193,0.6),
+    0 12px 35px rgba(0,0,0,0.2);
+
+  animation: softFloat 6s ease-in-out infinite;
+}
+
+/* Images */
+.top-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Floating animation */
+@keyframes softFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  .top-img {
+    width: 260px;
+    height: 300px;
+  }
+
+  .image-stack-top {
+    gap: 40px;
+  }
+}
+
+.top-img {
+  width: 300px;
+  height: 360px;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+}
+
+.top-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+</style>
+<div class="text">
+ <h4>so cute aww</h4>
+</div>
+<style>
+  .text{
+    h4 {
+      color: white;
+      text-wrap-style: pretty;
+    }
+    height: 1450px;
+    left: 950px;
+    position: absolute;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: larger;
+  }
+</style>
+
+<div class="text1">
+  <h2>our babyyyy </h2>
+</div>
+<style>
+  .text1{
+    h2 {
+      color: whitesmoke;
+    }
+    height: 1450px;
+    position: absolute;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  }
+
+</style>
+<div class="text2">
+  <h3>gui shap fr :p</h3>
+  </div>
+  <style>
+   h3{
+    color: white;
+   } 
+    .text2{
+      height: 1450px;
+      position: absolute;
+      right: 980px;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+    }
+    </style>
+    <style>
+      @keyframes floatText {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.text {
+  animation: floatText 7s ease-in-out infinite;
+}
+
+.text1 {
+  animation: floatText 6s ease-in-out infinite;
+}
+
+.text2 {
+  animation: floatText 8s ease-in-out infinite;
+}
+    </style>
+   <div class="main-text">
+   <div class="card">
+      <h2> Hii loml, all jokes aside, I love you so much. I want you and only you.
+    I never even wanted to date anyone, but you changed my mind.
+    I’ve made past mistakes, but I’m becoming better for both of us.
+    I want the best for us. I only want you.
+    I hope we stay forever and that the bad things I’ve done
+    have no space in our future — only good.
+    Soo yaana, I wanna say forgive me and let’s build our future together.
+    I know you’ve got things going on and life isn’t the best right now.
+    I hope things get better as soon as possible.
+    I’ll be waiting. I love you so much. Im truly lucky to have u </h2>
+    </div>
+   </div>
+<style>
+  body {
+    background: #fff0f5; /* soft pink background */
+  }
+
+  .main-text {
+    position: absolute;
+    top: 500px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1200px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .card {
+    background: white;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    font-family: "Indie Flower", cursive;
+    text-align: center;
+    line-height: 1.3;
+    font-size: 12px;
+  }
+  h2{
+    color: gray;
+  }
+</style>
+<!-- Floating Hearts -->
+<div class="hearts">
+  <span style="left:10%; animation-duration:7s;">❤️</span>
+  <span style="left:25%; animation-duration:9s;">💖</span>
+  <span style="left:40%; animation-duration:6s;">💕</span>
+  <span style="left:55%; animation-duration:10s;">💗</span>
+  <span style="left:70%; animation-duration:8s;">💘</span>
+  <span style="left:85%; animation-duration:7s;">💝</span>
+</div>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background: #fff0f5;
+    overflow: hidden;
+  }
+
+  /* Floating hearts container */
+  .hearts {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 0;
+  }
+
+  .hearts span {
+    position: absolute;
+    bottom: -50px;
+    font-size: 24px;
+    animation: floatUp 8s linear infinite;
+    opacity: 0.7;
+  }
+
+  @keyframes floatUp {
+    0% {
+      transform: translateY(0) scale(1);
+      opacity: 0.7;
+    }
+    100% {
+      transform: translateY(-110vh) scale(1.5);
+      opacity: 0;
+    }
+  }
+
+  <script>
+  const heartsContainer = document.getElementById("hearts");
+  const heartSymbols = ["❤️", "💖", "💕", "💗", "💘", "💝"];
+
+  function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = heartSymbols[Math.floor(Math.random() * heartSymbols.length)];
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = Math.random() * 15 + 15 + "px";
+    heart.style.animationDuration = Math.random() * 6 + 10 + "s"; // slower (10–16s)
+
+    heartsContainer.appendChild(heart);
+
+    setTimeout(() => {
+      heart.remove();
+    }, 16000);
+  }
+
+  setInterval(createHeart, 800); // random spawn timing
+</script>
+<audio id="bgMusic" autoplay loop>
+  <source src="/audio/love.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  const music = document.getElementById("bgMusic");
+  music.volume = 0.2; // 20% volume
+</script>
+</body>
+</html>
